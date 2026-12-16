@@ -23,7 +23,7 @@
 <h2> Connect with me <img src="https://raw.githubusercontent.com/MartenEMD/MartenEMD/main/data/Connect.gif" width="100px"> </h2>
 <p float="left">
   <a href="https://discordapp.com/users/479713616572973086"><img width="32px" src="https://raw.githubusercontent.com/MartenEMD/MartenEMD/main/data/Discord.png"></a>
-  <a href="https://www.reddit.com/user/Marten_CSharp"><img width="32px" src="https://raw.githubusercontent.com/MartenEMD/MartenEMD/main/data/Reddit.png"></a>
+  <!-- <a href="https://www.reddit.com/user/Marten_CSharp"><img width="32px" src="https://raw.githubusercontent.com/MartenEMD/MartenEMD/main/data/Reddit.png"></a> -->
 </p>
 
 [![Marten's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MartenEMD&custom_title=Activity%20Graph&hide_border=true&theme=react-dark)](https://github.com/MartenEMD/github-readme-activity-graph)
